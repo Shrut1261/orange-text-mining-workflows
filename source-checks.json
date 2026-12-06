@@ -1,0 +1,9 @@
+{
+  "bundled_csvs": {},
+  "csv_encodings": {},
+  "required_files": [
+    "Orange1.ows",
+    "Orange2.ows",
+    "Orange3.ows"
+  ]
+}

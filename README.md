@@ -1,3 +1,5 @@
+[Setup, inputs and validation](REPRODUCIBILITY.md)
+
 # Text Mining and Analysis Using Orange
 
 ## Introduction to Orange
